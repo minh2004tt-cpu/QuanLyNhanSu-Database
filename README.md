@@ -1,9 +1,9 @@
 # 🏢 HỆ THỐNG QUẢN LÝ NHÂN SỰ
 
 > **Bài tập lớn môn Cơ Sở Dữ Liệu**  
-> Trường: *(Tên trường)*  
-> Lớp: *(Tên lớp)*  
-> Học kỳ: II – Năm học 2024–2025
+> Trường: Đai Học Giao Thông Vận Tải
+> Lớp: KỸ SƯ VIỄN THÔNG  
+> Học kỳ: I – Năm học 2025–2026
 
 ---
 
@@ -12,10 +12,10 @@
 | STT | Họ và Tên | MSSV | Vai trò |
 |-----|-----------|------|---------|
 | 1   | *(Họ tên thành viên 1)* | *(MSSV)* | Nhóm trưởng |
-| 2   | *(Họ tên thành viên 2)* | *(MSSV)* | Thành viên |
+| 2   |Đào Đức Minh| *(MSSV)* | Thành viên |
 | 3   | *(Họ tên thành viên 3)* | *(MSSV)* | Thành viên |
 | 4   | *(Họ tên thành viên 4)* | *(MSSV)* | Thành viên |
-
+| 5   | *(Họ tên thành viên 4)* | *(MSSV)* | Thành viên |
 ---
 
 ## 🛠️ Công Nghệ Sử Dụng
