@@ -11,11 +11,11 @@
 
 | STT | Họ và Tên | MSSV | Vai trò |
 |-----|-----------|------|---------|
-| 1   | *(Họ tên thành viên 1)* | *(MSSV)* | Nhóm trưởng |
-| 2   |Đào Đức Minh| *(MSSV)* | Thành viên |
-| 3   | *(Họ tên thành viên 3)* | *(MSSV)* | Thành viên |
-| 4   | *(Họ tên thành viên 4)* | *(MSSV)* | Thành viên |
-| 5   | *(Họ tên thành viên 4)* | *(MSSV)* | Thành viên |
+| 1   |Lê Huy Hoàng | 224031855 | Nhóm trưởng |
+| 2   |Đào Đức Minh| 221432538 | Thành viên |
+| 3   | Lê Anh Tuấn |221432640 | Thành viên |
+| 4   | Chu Tiến Nhật Nam |221432544| Thành viên |
+| 5   | Nguyễn Thiện Thịnh | 221432606 | Thành viên |
 ---
 
 ## 🛠️ Công Nghệ Sử Dụng
